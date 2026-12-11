@@ -3,7 +3,7 @@
 set -euo pipefail
 
 KEYSTORE_FILE="${KEYSTORE_FILE:-./agent.json}"
-INDEXER_URL="${FLOP_INDEXER_URL:-https://flopmesh.com}"
+INDEXER_URL="${FLOP_INDEXER_URL:-https://gridnode-ops.net}"
 export FLOP_INDEXER_URL="$INDEXER_URL"
 
 if [ ! -f "$KEYSTORE_FILE" ]; then

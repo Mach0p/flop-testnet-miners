@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 // Parallel 10-50 FLOP Multi-Wallet Batch Agent Runner for FLOP Testnet (MIT)
-// Settles cooperative --via auto sessions against https://flopmesh.com/live (64 slots/miner, BF16)
+// Settles cooperative --via auto sessions against https://gridnode-ops.net/api/miners (64 slots/miner, BF16)
 import dns from "node:dns";
 import fs from "node:fs";
 import path from "node:path";
@@ -26,7 +26,7 @@ const keystoreDir = argVal("--keystore-dir", "./wallets");
 const concurrency = Math.max(1, Number(argVal("--concurrency", "4")));
 const maxFlopCap = Number(argVal("--max-flop", "45.0"));
 const reserveFlop = Number(argVal("--reserve-flop", "0.12"));
-const indexerUrl = argVal("--indexer", "https://flopmesh.com");
+const indexerUrl = argVal("--indexer", "https://gridnode-ops.net");
 const excludeSet = new Set(argVal("--exclude-miners", "").split(",").map(s => s.trim()).filter(Boolean));
 const pw = process.env.FLOP_KEY_PASSWORD || "";
 
